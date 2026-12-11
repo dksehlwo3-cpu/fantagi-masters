@@ -1,0 +1,6 @@
+{
+  "appId": "com.fantasymasters.solo",
+  "appName": "판타지 마스터즈: 솔로 크로니클",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}

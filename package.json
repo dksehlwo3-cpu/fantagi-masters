@@ -1,0 +1,15 @@
+{
+  "name": "fantasy-masters-solo",
+  "version": "1.0.0",
+  "description": "Fantasy Masters Solo Arena Android App",
+  "scripts": {
+    "build": "echo 'Static www ready'"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/core": "^6.1.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.2"
+  }
+}
